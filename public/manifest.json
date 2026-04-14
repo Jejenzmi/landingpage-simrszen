@@ -1,0 +1,30 @@
+{
+  "name": "SIMRSZEN - Sistem Informasi Manajemen Rumah Sakit",
+  "short_name": "SIMRSZEN",
+  "description": "Solusi SIMRS terintegrasi dari PT Zen Multimedia Indonesia untuk transformasi digital rumah sakit",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2563eb",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": [
+    "health",
+    "medical",
+    "business"
+  ],
+  "lang": "id-ID"
+}
